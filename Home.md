@@ -4,5 +4,5 @@
 * MAX9814 mic
 * MCP1702 voltage regulator
 * some led
-* some resistors
+* some resistor
 * some capacitor

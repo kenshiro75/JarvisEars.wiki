@@ -2,9 +2,9 @@
 
 * ESP12E (or F)
 * MCP1702 voltage regulator
-* VS1053
-##### REPLACED ######
 * MAX9814 mic
+* VS1053 encoder / decoder
+##### REPLACED ######
 * MCP3201 adc
 ##### REPLACED ######
 * some led

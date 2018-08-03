@@ -7,10 +7,10 @@
 ##### REPLACED ######
 * MCP3201 adc
 ##### REPLACED ######
-* some led
-* some resistor
-* some capacitor
-* some button
+* some leds
+* some resistors
+* some capacitors
+* some buttons
 
 based on : 
 https://perso.aquilenet.fr/~sven337/english/2016/07/14/DIY-wifi-baby-monitor.html

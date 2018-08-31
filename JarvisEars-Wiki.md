@@ -18,5 +18,6 @@ https://perso.aquilenet.fr/~sven337/english/2016/07/14/DIY-wifi-baby-monitor.htm
 coding help :
 https://www.instructables.com/id/Make-Your-Own-Spy-Bug-Arduino-Voice-Recorder/
 https://github.com/baldram/ESP_VS1053_Library
+https://github.com/Edzelf/Esp-radio/issues/36
 
 

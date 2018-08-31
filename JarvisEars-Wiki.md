@@ -18,6 +18,6 @@ based on :
 coding help :
 * [Make-Your-Own-Spy-Bug-Arduino-Voice-Recorder](https://www.instructables.com/id/Make-Your-Own-Spy-Bug-Arduino-Voice-Recorder/)
 * [ESP_VS1053_Library](https://github.com/baldram/ESP_VS1053_Library)
-* [VS1053 recording](https://github.com/Edzelf/Esp-radio/issues/36)
+* [ESP Record voice by vs1053](https://github.com/Edzelf/Esp-radio/issues/36)
 * [VS1053 recording example](http://www.vsdsp-forum.com/phpbb/viewtopic.php?t=586)
 * [Sending sound over the internet](https://www.hackster.io/middleca/sending-sound-over-the-internet-f097b4)
